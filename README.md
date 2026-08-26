@@ -3,6 +3,7 @@
 Notion-style note-taking app: React + TypeScript + Vite, no backend — data persists to `localStorage`.
 
 ## Features
+mmckdcmdd
 
 - Sidebar with nested pages (create/delete/collapse sub-pages)
 - Block editor: paragraphs, headings, to-dos, bulleted/numbered lists, quotes, code, callouts, dividers
