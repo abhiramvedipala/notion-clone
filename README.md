@@ -1,4 +1,4 @@
-# notion-clone -- A EXACT CLONE TO NOTION APP
+# notion-clone 
 
 Notion-style note-taking app: React + TypeScript + Vite, no backend — data persists to `localStorage`.
 
